@@ -13,13 +13,6 @@
 - 🧠 Working my way through ML & computer vision — LoRA training, LLM-powered tools, and vision projects
 - 🇩🇰 Based in Denmark
 
-## 🛠️ Things I'm building
-
-- **DDGA** — Deadlock match analyzer: stats dashboard, scrubbable map replay & timelines, plus an optional LLM that writes your coaching report.
-- **PixelSuite** — free in-browser image tools: batch pipeline, WebP/AVIF compressor, format converter, EXIF viewer. No uploads, no sign-ups.
-- **[inkdrop-syncKeyMap](https://github.com/MrFlou/inkdrop-syncKeyMap)** — Inkdrop plugin that keeps your notes in sync as `keymap.cson`.
-- **CV Website** — single-page CV powered by FastAPI + YAML, self-hosted on a Raspberry Pi.
-
 ## 🧰 Toolbox
 
 <p align="center">
