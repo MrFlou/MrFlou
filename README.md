@@ -27,17 +27,3 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
 </p>
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=MrFlou&show_icons=true&hide_border=true&count_private=true&theme=dark" alt="GitHub stats">
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=MrFlou&hide_border=true&theme=dark" alt="GitHub streak">
-</p>
-
----
-
-<p align="center">
-  <em>⚡ Old goal: "create more projects… and finish them."<br>Currently on track.</em>
-</p>
